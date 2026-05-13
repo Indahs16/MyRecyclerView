@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">MyNovelCollection</string>
+    <string name="novels_name">Judul Novel</string>
+    <string name="description">Sinopsis</string>
+
+    <string-array name="data_name">
+        <item>Grandmaster of Demonic Cultivation</item>
+        <item>Three Hundred Years of Longing</item>
+        <item>Ballad of Sword and Wine</item>
+        <item>Legend of Exorcism</item>
+        <item>The Scum Villain\'s Self-Saving System</item>
+        <item>The Disabled Tyrant\'s Beloved Pet Fish</item>
+        <item>Heaven Official\'s Blessing</item>
+        <item>The Husky and His White Cat Shizun</item>
+        <item>Dinghai Fusheng Records</item>
+    </string-array>
+
+    <string-array name="data_description">
+        <item>Wei Wuxian, grandmaster demonic cultivation, kembali ke dunia setelah 13 tahun mati. Bersama Lan Wangji, ia mengungkap misteri pembunuhan berantai dan menemukan kembali cinta yang terlupakan.</item>
+        <item>Seorang pria menunggu selama tiga ratus tahun untuk membalas dendam dan menemukan cinta sejatinya di tengah konflik dunia fana dan dunia dewa yang penuh intrik.</item>
+        <item>Shen Zechuan, tahanan politik, dan Xiao Chiye, jenderal muda, terjebak dalam pertarungan tahta dan strategi militer. Dari musuh bebuyutan menjadi partner tak terpisahkan.</item>
+        <item>Kong Hongjun tiba di Chang\'an untuk bergabung dengan departemen pembasmi iblis. Bersama rekan-rekannya, ia menghadapi monster dan misteri dari masa lalunya sendiri.</item>
+        <item>Shen Qingqiu transmigrasi ke novel cultivation sebagai villain yang akan mati tragis. Ia harus berusaha menyelamatkan dirinya sendiri sambil mengasuh murid-murid yang berbahaya.</item>
+        <item>Seorang pria modern transmigrasi menjadi ikan mas peliharaan kaisar tiran yang kejam. Ia harus beradaptasi dengan kehidupan istana dan menyembuhkan luka sang tiran.</item>
+        <item>Xie Lian, dewa yang telah gagal tiga kali, bertemu dengan Hua Cheng, raja hantu yang sangat mengaguminya selama 800 tahun. Bersama mereka mengungkap konspirasi langit dan bumi.</item>
+        <item>Mo Ran terlahir kembali ke masa mudanya. Ia menyadari bahwa gurunya, Chu Wanning, bukanlah monster yang ia kira. Perjalanan redemsi dan cinta lintas dua kehidupan.</item>
+        <item>Chen Xing tiba di era kacau dengan misi menenangkan lautan. Bersama Xiang Shu, ia menghadapi monster laut dan rahasia takdir yang menghubungkan mereka sejak ribuan tahun lalu.</item>
+    </string-array>
+
+    <integer-array name="data_photo">
+        <item>@drawable/grandmaster_demonic</item>
+        <item>@drawable/three_hundred_years</item>
+        <item>@drawable/ballad_sword_wine</item>
+        <item>@drawable/legend_exorcism</item>
+        <item>@drawable/scum_villain</item>
+        <item>@drawable/disabled_tyrant_fish</item>
+        <item>@drawable/heaven_official</item>
+        <item>@drawable/husky_white_cat</item>
+        <item>@drawable/dinghai_fusheng</item>
+    </integer-array>
+</resources>
